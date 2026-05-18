@@ -1,0 +1,73 @@
+*{
+    margin-bottom:8px;
+    color:#444;
+    font-weight:500;
+}
+
+.grupo input{
+    width:100%;
+    padding:14px;
+    border-radius:12px;
+    border:1px solid #ccc;
+    outline:none;
+    font-size:15px;
+    transition:0.3s;
+}
+
+.grupo input:focus{
+    border-color:#6f4e37;
+    box-shadow:0 0 10px rgba(111,78,55,0.2);
+}
+
+.btn-login{
+    width:100%;
+    padding:15px;
+    border:none;
+    background:#6f4e37;
+    color:white;
+    border-radius:12px;
+    font-size:16px;
+    cursor:pointer;
+    transition:0.3s;
+    margin-top:10px;
+}
+
+.btn-login:hover{
+    background:#5a3f2c;
+    transform:translateY(-2px);
+}
+
+.alerta{
+    background:#ffebeb;
+    color:#d60000;
+    padding:12px;
+    border-radius:10px;
+    margin-bottom:20px;
+    text-align:center;
+}
+
+.footer-login{
+    text-align:center;
+    margin-top:25px;
+    color:#888;
+    font-size:14px;
+}
+
+/* =========================
+RESPONSIVE
+========================= */
+
+@media(max-width:900px){
+
+    .lado-imagen{
+        display:none;
+    }
+
+    .lado-login{
+        width:100%;
+    }
+
+    .card-login{
+        width:90%;
+    }
+}

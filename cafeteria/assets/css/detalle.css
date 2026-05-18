@@ -1,0 +1,21 @@
+body {
+    font-family: Arial;
+    padding: 20px;
+}
+
+h2 {
+    text-align: center;
+}
+
+form {
+    margin-bottom: 10px;
+}
+
+button {
+    padding: 10px;
+}
+
+a {
+    display: block;
+    margin: 5px 0;
+}

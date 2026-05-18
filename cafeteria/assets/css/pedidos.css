@@ -1,0 +1,76 @@
+body {
+    margin: 0;
+    font-family: Arial;
+    background: #f4f4f4;
+}
+
+.container {
+    padding: 10px;
+}
+
+h2 {
+    text-align: center;
+}
+
+/* CATEGORÍAS */
+.categorias {
+    display: flex;
+    overflow-x: auto;
+    gap: 5px;
+    margin-bottom: 10px;
+}
+
+.categorias button {
+    padding: 10px;
+    border: none;
+    background: #333;
+    color: white;
+    border-radius: 8px;
+}
+
+/* PRODUCTOS */
+.productos {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 8px;
+}
+
+.productos button {
+    padding: 15px;
+    border: none;
+    border-radius: 10px;
+    background: #2196F3;
+    color: white;
+    font-size: 14px;
+}
+
+/* CARRITO */
+.carrito {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background: white;
+    padding: 10px;
+    border-top: 2px solid #ddd;
+}
+
+.item {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 5px;
+}
+
+.item button {
+    padding: 5px 10px;
+    margin: 0 5px;
+}
+
+.guardar {
+    width: 100%;
+    padding: 15px;
+    background: green;
+    color: white;
+    border: none;
+    border-radius: 10px;
+}

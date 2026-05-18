@@ -1,0 +1,29 @@
+body {
+    font-family: Arial;
+    background: #f4f4f4;
+    text-align: center;
+}
+
+.salones {
+    margin-bottom: 10px;
+}
+
+.salones button {
+    padding: 10px;
+    margin: 5px;
+}
+
+#mesas {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+    padding: 10px;
+}
+
+.mesa {
+    padding: 30px;
+    color: white;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 18px;
+}
